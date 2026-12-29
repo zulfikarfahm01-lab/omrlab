@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.streamlit/secrets.toml
+*snapshot*.json
+debug_out/
+samples/
+*.tif
+*.tiff
+.DS_Store
